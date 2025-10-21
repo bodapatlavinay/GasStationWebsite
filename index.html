@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Prestige Gas Station & Arias Auto Repair • 375 Main St, Waltham</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Fuel up fast. Fix it right. Prestige Gas Station and Arias Auto Repair at 375 Main St, Waltham, MA. Call for today's fuel price and same-day service." />
+  <link rel="canonical" href="https://YOUR-NETLIFY-SITE.netlify.app/">
+
+  <!-- Tailwind (no build step) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: { colors: { prestige: '#FFD60A', ink: '#111111' } } }
+    }
+  </script>
+
+  <!-- LocalBusiness / GasStation / AutoRepair schema -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"LocalBusiness",
+    "name":"Prestige Gas Station & Arias Auto Repair",
+    "url":"https://YOUR-NETLIFY-SITE.netlify.app/",
+    "address":{"@type":"PostalAddress","streetAddress":"375 Main St","addressLocality":"Waltham","addressRegion":"MA"},
+    "department":[
+      {"@type":"GasStation","name":"Prestige Gas Station"},
+      {"@type":"AutoRepair","name":"Arias Auto Repair"}
+    ],
+    "telephone":"+1-555-123-4567"
+  }
+  </script>
+
+  <style>.coupon-dash{border-style:dashed}</style>
+</head>
+<body class="text-ink bg-white">
+
+  <!-- Header -->
+  <header class="bg-black text-white">
+    <div class="mx-auto max-w-6xl px-4 py-4 flex items-center justify-between">
+      <a href="#home" class="font-extrabold text-lg flex items-center gap-3">
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-prestige text-black">P</span>
+        <span>Prestige Gas Station</span>
+        <span class="hidden md:inline text-prestige">•</span>
+        <span class="hidden md:inline">Arias Auto Repair</span>
+      </a>
+      <nav class="hidden md:flex gap-6 text-sm">
+        <a href="#fuel" class="hover:text-prestige">Fuel</a>
+        <a href="#repair" class="hover:text-prestige">Auto Repair</a>
+        <a href="#gallery" class="hover:text-prestige">Gallery</a>
+        <a href="#coupons" class="hover:text-prestige">Coupons</a>
+        <a href="#contact" class="hover:text-prestige">Contact</a>
+      </nav>
+      <a href="tel:+15551234567" class="bg-prestige text-black px-4 py-2 rounded text-sm font-bold hover:bg-yellow-300">Call</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="bg-white">
+    <div class="mx-auto max-w-6xl px-4 py-16 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <span class="inline-block bg-prestige text-black font-bold px-3 py-1 rounded">375 Main St, Waltham, MA</span>
+        <h1 class="text-3xl md:text-5xl font-extrabold leading-tight mt-3">
+          Fuel up fast. <span class="text-prestige">Fix it right.</span>
+        </h1>
+        <p class="mt-4 text-slate-700">Prestige Gas Station + Arias Auto Repair in one stop. Honest quotes, same-day service on most jobs.</p>
+        <div class="mt-6 flex gap-3">
+          <a href="#repair" class="bg-black text-prestige px-5 py-3 rounded font-bold hover:bg-prestige hover:text-black transition">Auto Repair</a>
+          <a href="#coupons" class="border border-black px-5 py-3 rounded font-bold hover:bg-black hover:text-prestige transition">Today’s Coupons</a>
+        </div>
+        <div class="mt-6 text-sm text-slate-600">
+          <p><strong>Hours:</strong> Mon–Sat 7am–8pm, Sun 8am–6pm</p>
+          <p><strong>Address:</strong> 375 Main St, Waltham, MA</p>
+        </div>
+      </div>
+      <div class="rounded-lg overflow-hidden shadow ring-2 ring-prestige">
+        <img loading="lazy"
+             src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1600&auto=format&fit=crop"
+             alt="Gas station at dusk" class="w-full h-72 object-cover">
+      </div>
+    </div>
+  </section>
+
+  <!-- Fuel -->
+  <section id="fuel" class="py-14 border-t">
+    <div class="mx-auto max-w-6xl px-4">
+      <h2 class="text-2xl font-extrabold">Prestige Gas Station</h2>
+      <p class="mt-2 text-slate-700">Competitive prices, clean pumps, free air, and contactless pay. Call for today’s price.</p>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href="tel:+15551234567" class="bg-black text-prestige px-4 py-2 rounded font-bold hover:bg-prestige hover:text-black transition">Call for Price</a>
+        <a target="_blank" href="https://maps.google.com/?q=375+Main+St,+Waltham,+MA"
+           class="border border-black px-4 py-2 rounded font-bold hover:bg-black hover:text-prestige transition">Directions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Auto Repair (Expanded with Real Images) -->
+  <section id="repair" class="py-14 bg-[#fffbea]">
+    <div class="mx-auto max-w-6xl px-4">
+      <h2 class="text-2xl font-extrabold">Arias Auto Repair</h2>
+      <p class="mt-2 text-slate-800">ASE-certified technicians. Transparent estimates. Warranty on parts & labor.</p>
+
+      <div class="mt-6 grid md:grid-cols-4 gap-6">
+        <!-- 1 Oil Change -->
+        <article class="bg-white rounded-lg shadow border overflow-hidden">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1588516205388-0e597cc6b279?q=80&w=1200&auto=format&fit=crop" alt="Oil change service" class="w-full h-36 object-cover">
+          <div class="p-5">
+            <h3 class="font-semibold">Oil Change</h3>
+            <p class="text-sm text-slate-600">Conventional & synthetic. 20-point inspection.</p>
+            <p class="mt-2 font-semibold">$49–$89</p>
+          </div>
+        </article>
+
+        <!-- 2 Brakes & Rotors -->
+        <article class="bg-white rounded-lg shadow border overflow-hidden">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1592853625600-0b0564f2647b?q=80&w=1200&auto=format&fit=crop" alt="Brake pads and rotor" class="w-full h-36 object-cover">
+          <div class="p-5">
+            <h3 class="font-semibold">Brakes & Rotors</h3>
+            <p class="text-sm text-slate-600">Pads, rotors, fluid flush.</p>
+            <p class="mt-2 font-semibold">$179–$399</p>
+          </div>
+        </article>
+
+        <!-- 3 Tires & Alignment -->
+        <article class="bg-white rounded-lg shadow border overflow-hidden">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1581980932373-6cc6e0700f3a?q=80&w=1200&auto=format&fit=crop" alt="Tire service and alignment" class="w-full h-36 object-cover">
+          <div class="p-5">
+            <h3 class="font-semibold">Tires & Alignment</h3>
+            <p class="text-sm text-slate-600">Mount/balance, rotations, 4-wheel alignment.</p>
+            <p class="mt-2 font-semibold">$49–$129</p>
+          </div>
+        </article>
+
+        <!-- 4 Battery Replacement -->
+        <article class="bg-white rounded-lg shadow border overflow-hidden">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1615022702095-ff2c036f336f?q=80&w=1200&auto=format&fit=crop" alt="Car battery replacement" class="w-full h-36 object-cover">
+          <div class="p-5">
+            <h3 class="font-semibold">Battery Replacement</h3>
+            <p class="text-sm text-slate-600">Testing and install; no-start diagnostics.</p>
+            <p class="mt-2 font-semibold">$129–$249</p>
+          </div>
+        </article>
+
+        <!-- 5 Engine Diagnostics -->
+        <article class="bg-white rounded-lg shadow border overflow-hidden">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1542362567-b07e54358753?q=80&w=1200&auto=format&fit=crop" alt="Engine diagnostics scanner" class="w-full h-36 object-cover">
+          <div class="p-5">
+            <h3 class="font-semibold">Engine Diagnostics</h3>
+            <p class="text-sm text-slate-600">Check-engine light scan and estimate.</p>
+            <p class="mt-2 font-semibold">$79–$149</p>
+          </div>
+        </article>
+
+        <!-- 6 AC & Heating -->
+        <article class="bg-white rounded-lg shadow border overflow-hidden">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1607863680078-3b1327958b51?q=80&w=1200&auto=format&fit=crop" alt="Car AC vent" class="w-full h-36 object-cover">
+          <div class="p-5">
+            <h3 class="font-semibold">AC & Heating Repair</h3>
+            <p class="text-sm text-slate-600">Refrigerant recharge, leak test, blower.</p>
+            <p class="mt-2 font-semibold">$129–$399</p>
+          </div>
+        </article>
+
+        <!-- 7 Suspension & Shocks -->
+        <article class="bg-white rounded-lg shadow border overflow-hidden">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1600077106728-0e7aa8201d77?q=80&w=1200&auto=format&fit=crop" alt="Suspension and shocks" class="w-full h-36 object-cover">
+          <div class="p-5">
+            <h3 class="font-semibold">Suspension & Shocks</h3>
+            <p class="text-sm text-slate-600">Shocks/struts, ball joints, bushings.</p>
+            <p class="mt-2 font-semibold">$199–$749</p>
+          </div>
+        </article>
+
+        <!-- 8 State Inspection / Emissions -->
+        <article class="bg-white rounded-lg shadow border overflow-hidden">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1619767886558-efdc259cde1e?q=80&w=1200&auto=format&fit=crop" alt="Vehicle inspection checklist" class="w-full h-36 object-cover">
+          <div class="p-5">
+            <h3 class="font-semibold">State Inspection / Emissions</h3>
+            <p class="text-sm text-slate-600">Annual sticker and emissions readiness.</p>
+            <p class="mt-2 font-semibold">$35–$99</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEW: Gallery -->
+  <section id="gallery" class="py-14">
+    <div class="mx-auto max-w-6xl px-4">
+      <h2 class="text-2xl font-extrabold">Gallery</h2>
+      <p class="mt-2 text-slate-700">A look around our pumps and service bays.</p>
+
+      <div class="mt-6 grid gap-4 md:grid-cols-3">
+        <img loading="lazy" class="w-full h-52 object-cover rounded ring-1 ring-slate-200"
+             src="https://images.unsplash.com/photo-1552872673-9b7b99711ebb?q=80&w=1200&auto=format&fit=crop" alt="Fuel pumps row">
+        <img loading="lazy" class="w-full h-52 object-cover rounded ring-1 ring-slate-200"
+             src="https://images.unsplash.com/photo-1579338559194-a162d19bf842?q=80&w=1200&auto=format&fit=crop" alt="Mechanic at workbench">
+        <img loading="lazy" class="w-full h-52 object-cover rounded ring-1 ring-slate-200"
+             src="https://images.unsplash.com/photo-1515923162045-83f2d0859b46?q=80&w=1200&auto=format&fit=crop" alt="Service bay interior">
+        <img loading="lazy" class="w-full h-52 object-cover rounded ring-1 ring-slate-200"
+             src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200&auto=format&fit=crop" alt="Gas station evening">
+        <img loading="lazy" class="w-full h-52 object-cover rounded ring-1 ring-slate-200"
+             src="https://images.unsplash.com/photo-1503376789591-5ac3c7a7d2d0?q=80&w=1200&auto=format&fit=crop" alt="Forecourt and canopy">
+        <img loading="lazy" class="w-full h-52 object-cover rounded ring-1 ring-slate-200"
+             src="https://images.unsplash.com/photo-1604147706282-88a83b5ff8d0?q=80&w=1200&auto=format&fit=crop" alt="Mechanic with diagnostics">
+      </div>
+    </div>
+  </section>
+
+  <!-- Coupon -->
+  <section id="coupons" class="py-14">
+    <div class="mx-auto max-w-6xl px-4">
+      <h2 class="text-2xl font-extrabold">Today’s Coupon</h2>
+      <div class="mt-4 p-5 border-2 coupon-dash rounded-lg grid md:grid-cols-2 gap-5">
+        <div>
+          <h3 class="font-semibold">$10 off Oil Change</h3>
+          <p class="text-sm text-slate-700">Show this code at Arias Auto Repair after fueling at Prestige Gas Station today.</p>
+          <ul class="list-disc list-inside text-sm text-slate-700 mt-2">
+            <li>Valid with gas purchase the same day</li>
+            <li>One per vehicle</li>
+            <li>Expires: end of day</li>
+          </ul>
+        </div>
+        <div>
+          <div id="couponCode" class="text-3xl font-extrabold tracking-widest">OCT-20</div>
+          <button onclick="window.print()" class="mt-3 border border-black px-4 py-2 rounded font-bold hover:bg-black hover:text-prestige transition">Print</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-14 bg-black text-white">
+    <div class="mx-auto max-w-6xl px-4 grid md:grid-cols-2 gap-8">
+      <div>
+        <h2 class="text-2xl font-extrabold">Contact</h2>
+        <ul class="mt-4 space-y-2 text-slate-200 text-sm">
+          <li><strong>Gas Station:</strong> <a class="underline text-prestige" href="tel:+15551234567">(555) 123-4567</a></li>
+          <li><strong>Auto Repair:</strong> <a class="underline text-prestige" href="tel:+15551234567">(555) 123-4567</a></li>
+          <li><strong>Email:</strong> <a class="underline text-prestige" href="mailto:service@prestigegas.com">service@prestigegas.com</a></li>
+          <li><strong>Address:</strong> 375 Main St, Waltham, MA</li>
+        </ul>
+        <div class="mt-4 flex gap-3">
+          <a href="tel:+15551234567" class="bg-prestige text-black px-4 py-2 rounded font-bold hover:bg-yellow-300">Call</a>
+          <a target="_blank" href="https://maps.google.com/?q=375+Main+St,+Waltham,+MA"
+             class="border border-prestige px-4 py-2 rounded font-bold hover:bg-prestige hover:text-black">Directions</a>
+        </div>
+      </div>
+      <div>
+        <iframe title="Map" class="w-full h-64 rounded ring-2 ring-prestige"
+                src="https://www.google.com/maps?q=375%20Main%20St,%20Waltham,%20MA&output=embed"></iframe>
+      </div>
+    </div>
+    <div class="text-center text-slate-400 text-xs mt-8">© <span id="yr"></span> Prestige Gas Station • Arias Auto Repair</div>
+  </section>
+
+  <!-- Sticky mobile bar -->
+  <div class="fixed md:hidden bottom-0 left-0 right-0 flex bg-black border-t border-yellow-700">
+    <a class="flex-1 text-center py-3 text-prestige font-bold" href="tel:+15551234567">Call</a>
+    <a class="flex-1 text-center py-3 text-prestige font-bold"
+       target="_blank" href="https://maps.google.com/?q=375+Main+St,+Waltham,+MA">Directions</a>
+    <a class="flex-1 text-center py-3 text-prestige font-bold" href="#coupons">Coupon</a>
+  </div>
+
+  <script>
+    // Footer year
+    document.getElementById('yr').textContent = new Date().getFullYear();
+    // Auto-generate coupon code like "OCT-20"
+    const months = ["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
+    const d = new Date();
+    const code = months[d.getMonth()] + "-" + String(d.getDate()).padStart(2,"0");
+    const el = document.getElementById('couponCode');
+    if (el) el.textContent = code;
+  </script>
+</body>
+</html>
